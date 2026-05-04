@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./dist/output.css">
+    <title>Abderrahmane Hajjam</title>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header class="bg-gray-900 text-white py-4 px-6">
+  <div class="container mx-auto flex justify-between items-center">
+
+    <h1 class="text-xl font-bold">Abderrahmane Hajjam</h1>
+
+    <nav class="space-x-6 flex items-center">
+      <a href="#about" class="hover:text-gray-400">About</a>
+      <a href="#projects" class="hover:text-gray-400">Projects</a>
+      <a href="#contact" class="hover:text-gray-400">Contact</a>
+      <a href="#resume" class="hover:text-gray-400">Resume</a>
+    </nav>
+
+  </div>
+</header>
+
+
+<!-- HERO -->
+<section class="bg-gray-100 py-24 text-center">
+  <div class="container mx-auto">
+
+    <h2 class="text-5xl font-bold mb-4">
+      Hi, I'm Abderrahmane Hajjam
+    </h2>
+
+    <p class="text-gray-600 mb-8 text-lg">
+      Computer Engineering & Artificial Intelligence student at ENSAM Casablanca,
+      passionate about building innovative and efficient applications.
+    </p>
+
+    <a href="#projects"
+       class="bg-blue-500 text-white px-6 py-3 rounded hover:bg-blue-600">
+      View My Projects
+    </a>
+
+  </div>
+</section>
+
+<!-- RESUME -->
+<section id="resume" class="py-24 bg-gray-50">
+
+  <div class="max-w-3xl mx-auto px-6 text-center">
+
+    <h2 class="text-4xl font-bold mb-6 text-gray-900">
+      Resume
+    </h2>
+
+    <p class="text-gray-600 mb-10">
+      You can download my CV to learn more about my skills, education, and projects.
+    </p>
+
+    <!-- Download Button -->
+    <a href="cv.pdf" download
+       class="bg-blue-500 text-white px-6 py-3 rounded hover:bg-blue-600">
+      📄 Download CV
+    </a>
+
+  </div>
+
+</section>
+<!-- ABOUT / EDUCATION -->
+<section id="about" class="py-24 bg-gradient-to-b from-blue-50 to-white">
+
+  <div class="max-w-5xl mx-auto px-6">
+
+    <!-- TITLE -->
+    <h2 class="text-4xl font-bold text-center mb-12 text-gray-900">
+      About Me & Education
+    </h2>
+
+    <!-- GRID -->
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+
+      <!-- PROFILE CARD -->
+      <div class="bg-white rounded-2xl p-8 shadow-sm border border-gray-100
+                  hover:shadow-xl hover:-translate-y-1 transition duration-300">
+
+        <h3 class="text-xl font-semibold text-gray-900 mb-4">
+          👨‍💻 Profile
+        </h3>
+
+        <p class="text-gray-600 leading-relaxed text-sm">
+          Student in Artificial Intelligence & Computer Engineering at ENSAM Casablanca,
+          passionate about building innovative and high-performance applications.
+          Curious about systems and motivated by solving real-world problems.
+          Seeking internship experience to contribute to real projects and grow as a developer.
+        </p>
+      </div>
+
+      <!-- EDUCATION CARD -->
+      <div class="bg-white rounded-2xl p-8 shadow-sm border border-gray-100
+                  hover:shadow-xl hover:-translate-y-1 transition duration-300">
+
+        <h3 class="text-xl font-semibold text-gray-900 mb-6">
+          🎓 Education
+        </h3>
+
+        <!-- ITEM 1 -->
+        <div class="mb-6">
+          <p class="text-gray-900 font-medium">
+            ENSAM Casablanca
+          </p>
+          <p class="text-sm text-gray-600">
+            Engineering Cycle — Computer Engineering & AI
+          </p>
+          <span class="text-xs text-blue-600 font-medium">
+            2023 – Present
+          </span>
+        </div>
+
+        <hr class="my-4">
+
+        <!-- ITEM 2 -->
+        <div>
+          <p class="text-gray-900 font-medium">
+            Jaafar El Fassi Al Fihri High School
+          </p>
+          <p class="text-sm text-gray-600">
+            Baccalaureate — Mathematical Sciences A
+          </p>
+          <span class="text-xs text-blue-600 font-medium">
+            2021 – 2022
+          </span>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- PROJECTS -->
+<!-- PROJECTS -->
+<section id="projects" class="py-24 bg-white">
+
+  <div class="max-w-6xl mx-auto px-6">
+
+    <h2 class="text-3xl font-bold text-center mb-10">
+      My Projects
+    </h2>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+      <!-- PROJECT 1 -->
+      <div class="bg-gray-100 p-6 rounded-lg shadow-md hover:shadow-lg transition">
+
+        <h3 class="font-bold text-lg mb-2">Student Management App</h3>
+
+        <p class="text-gray-600 text-sm mb-4">
+          Python/Tkinter CRUD application to manage student records with GUI.
+        </p>
+
+        <!-- GitHub Link -->
+        <a href="https://github.com/hajjamabderrahmane/gestion-etudiants-tkinter.git"
+           target="_blank"
+           class="inline-flex items-center gap-2 text-sm text-gray-700 hover:text-blue-600 transition">
+
+          <!-- GitHub Icon -->
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.604-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.463-1.11-1.463-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.578 9.578 0 0112 6.836c.85.004 1.705.114 2.504.336 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.202 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.741 0 .267.18.578.688.48C19.138 20.161 22 16.418 22 12c0-5.523-4.477-10-10-10z"/>
+          </svg>
+
+          GitHub
+        </a>
+      </div>
+
+      <!-- PROJECT 2 -->
+      <div class="bg-gray-100 p-6 rounded-lg shadow-md hover:shadow-lg transition">
+
+        <h3 class="font-bold text-lg mb-2">REST API – Loan Management</h3>
+
+        <p class="text-gray-600 text-sm mb-4">
+          Laravel & PostgreSQL REST API for secure loan and user management.
+        </p>
+
+        <a href="https://github.com/hajjamabderrahmane/Loan-management.git"
+           target="_blank"
+           class="inline-flex items-center gap-2 text-sm text-gray-700 hover:text-blue-600 transition">
+
+          <!-- GitHub Icon -->
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.604-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.463-1.11-1.463-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.578 9.578 0 0112 6.836c.85.004 1.705.114 2.504.336 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.202 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.741 0 .267.18.578.688.48C19.138 20.161 22 16.418 22 12c0-5.523-4.477-10-10-10z"/>
+          </svg>
+
+          GitHub
+        </a>
+      </div>
+
+      <!-- PROJECT 3 -->
+      <div class="bg-gray-100 p-6 rounded-lg shadow-md hover:shadow-lg transition">
+
+        <h3 class="font-bold text-lg mb-2">CI/CD Pipeline Optimization</h3>
+
+        <p class="text-gray-600 text-sm mb-4">
+          DevOps project optimizing CI/CD pipeline using PERT/CPM and critical path analysis.
+        </p>
+
+        <a href="https://github.com/hajjamabderrahmane/pipeline-optimization-devops.git"
+           target="_blank"
+           class="inline-flex items-center gap-2 text-sm text-gray-700 hover:text-blue-600 transition">
+
+          <!-- GitHub Icon -->
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.604-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.463-1.11-1.463-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.578 9.578 0 0112 6.836c.85.004 1.705.114 2.504.336 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.202 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.741 0 .267.18.578.688.48C19.138 20.161 22 16.418 22 12c0-5.523-4.477-10-10-10z"/>
+          </svg>
+
+          GitHub
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Certefication -->
+<section id="certifications" class="py-24 bg-gray-50">
+  <div class="container mx-auto max-w-6xl px-6">
+
+    <!-- Title -->
+    <h2 class="text-4xl font-bold text-center mb-12">
+      Certifications
+    </h2>
+
+    <!-- Grid -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+      <!-- Card 1 -->
+      <div class="bg-white rounded-2xl shadow-md p-6 border border-gray-100
+                  hover:shadow-xl hover:-translate-y-1 transition duration-300">
+
+        <h3 class="text-lg font-semibold mb-2">
+          Introduction to Cybersecurity
+        </h3>
+        <p class="text-sm text-gray-500 mb-4">
+          Cisco
+        </p>
+
+        <span class="inline-block text-xs bg-blue-100 text-blue-600 px-3 py-1 rounded-full">
+          Security
+        </span>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="bg-white rounded-2xl shadow-md p-6 border border-gray-100
+                  hover:shadow-xl hover:-translate-y-1 transition duration-300">
+
+        <h3 class="text-lg font-semibold mb-2">
+          GitHub Foundations
+        </h3>
+        <p class="text-sm text-gray-500 mb-4">
+          DataCamp
+        </p>
+
+        <span class="inline-block text-xs bg-purple-100 text-purple-600 px-3 py-1 rounded-full">
+          Tools
+        </span>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="bg-white rounded-2xl shadow-md p-6 border border-gray-100
+                  hover:shadow-xl hover:-translate-y-1 transition duration-300">
+
+        <h3 class="text-lg font-semibold mb-2">
+          Python Essentials 1 & 2
+        </h3>
+        <p class="text-sm text-gray-500 mb-4">
+          Cisco
+        </p>
+
+        <span class="inline-block text-xs bg-green-100 text-green-600 px-3 py-1 rounded-full">
+          Programming
+        </span>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="bg-white rounded-2xl shadow-md p-6 border border-gray-100
+                  hover:shadow-xl hover:-translate-y-1 transition duration-300">
+
+        <h3 class="text-lg font-semibold mb-2">
+          Responsive Web Design
+        </h3>
+        <p class="text-sm text-gray-500 mb-4">
+          freeCodeCamp
+        </p>
+
+        <span class="inline-block text-xs bg-yellow-100 text-yellow-600 px-3 py-1 rounded-full">
+          Frontend
+        </span>
+      </div>
+
+      <!-- Card 5 -->
+      <div class="bg-white rounded-2xl shadow-md p-6 border border-gray-100
+                  hover:shadow-xl hover:-translate-y-1 transition duration-300">
+
+        <h3 class="text-lg font-semibold mb-2">
+          Networking Basics
+        </h3>
+        <p class="text-sm text-gray-500 mb-4">
+          Cisco
+        </p>
+
+        <span class="inline-block text-xs bg-red-100 text-red-600 px-3 py-1 rounded-full">
+          Networking
+        </span>
+      </div>
+
+      <!-- Card 6 -->
+      <div class="bg-white rounded-2xl shadow-md p-6 border border-gray-100
+                  hover:shadow-xl hover:-translate-y-1 transition duration-300">
+
+        <h3 class="text-lg font-semibold mb-2">
+          SQL (Intro & Intermediate)
+        </h3>
+        <p class="text-sm text-gray-500 mb-4">
+          DataCamp
+        </p>
+
+        <span class="inline-block text-xs bg-indigo-100 text-indigo-600 px-3 py-1 rounded-full">
+          Database
+        </span>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="py-24 bg-white">
+  <div class="container mx-auto text-center max-w-2xl">
+
+    <h2 class="text-3xl font-bold mb-8">Get in Touch</h2>
+
+    <form class="space-y-4">
+
+      <input class="w-full border p-3 rounded focus:ring-2 focus:ring-blue-500"
+             placeholder="Your Name">
+
+      <input class="w-full border p-3 rounded focus:ring-2 focus:ring-blue-500"
+             placeholder="Your Email">
+
+      <textarea class="w-full border p-3 rounded focus:ring-2 focus:ring-blue-500"
+                rows="5" placeholder="Your Message"></textarea>
+
+      <button class="bg-blue-500 text-white px-6 py-3 rounded hover:bg-blue-600">
+        Send Message
+      </button>
+
+    </form>
+
+    <div class="mt-6 space-x-4 text-gray-600">
+      <a class="hover:text-blue-500">LinkedIn</a>
+      <a class="hover:text-blue-500">GitHub</a>
+      <a class="hover:text-blue-500">Email</a>
+    </div>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-gray-900 text-white py-8">
+  <div class="container mx-auto text-center">
+    <p>&copy; 2026 Abderrahmane Hajjam. All rights reserved.</p>
+  </div>
+</footer>
+
+</body>
+</html>
